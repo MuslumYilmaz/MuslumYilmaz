@@ -4,7 +4,14 @@ Senior Frontend Engineer focused on Angular, TypeScript, NgRx and RxJS, with an 
 
 I build and maintain [FrontendAtlas](https://frontendatlas.com), an independent frontend interview-preparation and hands-on practice platform.
 
+## What I work on
+
+- Angular change detection and signals, including the move to `OnPush` by default in Angular 22
+- RxJS concurrency in UI flows: cancellation, ordering and race conditions
+- Frontend testing and performance budgets
+
 ## Selected Open Source Contributions
 
 - [ESLint — Clarify `eqeqeq` suggestion behavior](https://github.com/eslint/eslint/pull/21256): documented when an equality suggestion can change runtime behavior and added supporting MDN guidance.
 - [Preact — Clarify keyed Fragment reconciliation](https://github.com/preactjs/preact-www/pull/1394): explained how stable Fragment keys preserve group identity during reordering while keeping the v10 and v11 guides aligned.
+- [Web Almanac — Turkish translation of the 2025 Third Parties chapter](https://github.com/HTTPArchive/almanac.httparchive.org/pull/4556): translated HTTP Archive's annual chapter on third-party code for Turkish readers ([published chapter](https://almanac.httparchive.org/tr/2025/third-parties)).
