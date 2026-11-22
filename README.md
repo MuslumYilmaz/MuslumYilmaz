@@ -16,3 +16,7 @@ I build and maintain [FrontendAtlas](https://frontendatlas.com), an independent 
 - [ESLint — Clarify `eqeqeq` suggestion behavior](https://github.com/eslint/eslint/pull/21256): documented when an equality suggestion can change runtime behavior and added supporting MDN guidance.
 - [Preact — Clarify keyed Fragment reconciliation](https://github.com/preactjs/preact-www/pull/1394): explained how stable Fragment keys preserve group identity during reordering while keeping the v10 and v11 guides aligned.
 - [Web Almanac — Turkish translation of the 2025 Third Parties chapter](https://github.com/HTTPArchive/almanac.httparchive.org/pull/4556): translated HTTP Archive's annual chapter on third-party code for Turkish readers ([published chapter](https://almanac.httparchive.org/tr/2025/third-parties)).
+
+## Writing
+
+- [When Component Tests Fail Before the First Assertion](https://www.softwaretestingmagazine.com/knowledge/when-component-tests-fail-before-the-first-assertion/) (Software Testing Magazine, November 2026): how to separate module, DOM and application errors when component tests break before any assertion runs, drawn from moving an Angular test suite to Vitest.
